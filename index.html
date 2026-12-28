@@ -1,80 +1,84 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Eugenio Ruggieri. Ricerca indipendente nel campo dell'intelligenza artificiale, innovazione tecnologica, progetti open source e interessi personali e culturali.">
-  <title>Eugenio Ruggieri · Ricerca, Tecnologia e Cultura</title>
+  <meta name="description" content="Eugenio Ruggieri. Independent research in artificial intelligence, technological innovation, open source projects, and personal and cultural interests.">
+  <title>Eugenio Ruggieri · Research, Technology and Culture</title>
   <link rel="canonical" href="https://eruggie.github.io/">
-  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/">
-  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/en/">
+  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/">
+  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/">
+  <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202b37'/%3E%3Ctext x='5' y='39' font-family='sans-serif' font-size='21' font-weight='700' fill='%23f5f4ef'%3Eruge.%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="personal.css">
+  <script defer src="gallery.js"></script>
 </head>
 <body>
-<div class="personal-wrap">
-  <header class="personal-header">
-    <div class="signature">
-      <span class="monogram" aria-hidden="true">ruge<span>.</span></span>
-      <span>Eugenio Ruggieri<small>Ricerca · Tecnologia · Cultura</small></span>
-    </div>
-    <span class="github-name">eruggie <span aria-hidden="true">/</span> GitHub</span>
-    <nav class="language-switch" aria-label="Lingua">
-      <a href="./" lang="it" hreflang="it" aria-label="Italiano" aria-current="page">IT</a>
-      <span aria-hidden="true">|</span>
-      <a href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
+  <header>
+    <strong class="logo">ruge<b>.</b></strong>
+    <span class="tagline">Research · Technology · Culture</span>
+    <a href="https://github.com/eruggie">GitHub ↗</a>
+    <nav aria-label="Language">
+      <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+      <a href="it/" lang="it" hreflang="it" aria-label="Italiano">IT</a>
     </nav>
   </header>
   <main>
-    <section class="personal-intro" aria-labelledby="personal-title">
+    <section class="intro" aria-labelledby="name">
       <div>
-        <p class="eyebrow">Intelligenza artificiale · Trasformazione digitale · ICT</p>
-        <h1 id="personal-title">Eugenio<br>Ruggieri<span>.</span></h1>
+        <p class="topics">Artificial Intelligence · Digital Transformation · ICT</p>
+        <h1 id="name">Eugenio<br>Ruggieri<b>.</b></h1>
+        <p class="lead">Technology and research,<br><b>driven by curiosity.</b></p>
       </div>
-      <div class="intro-copy">
-        <p class="intro-lead">Tecnologia e ricerca,<br>con curiosità.</p>
-        <p>Già dirigente informatico del Servizio Sanitario Regionale Toscano, oggi in pensione, proseguo la mia attività di consulente, formatore e ricercatore indipendente.</p>
-        <p>Il mio percorso professionale si è sviluppato nell'ambito dei sistemi informativi, dell'innovazione tecnologica e della trasformazione digitale, con particolare riferimento alla sanità pubblica.</p>
-        <p>Oggi dedico particolare attenzione alla ricerca sull'intelligenza artificiale, alle sue applicazioni e alle implicazioni tecnologiche, scientifiche e sociali della sua evoluzione.</p>
-        <p>Mi piace capire come funzionano le cose, possibilmente mettendoci le mani.</p>
-        <p>Questo spazio raccoglie i risultati delle mie attività di ricerca e sperimentazione, progetti open source e contributi che nascono dai miei interessi personali e culturali.</p>
+      <div class="gallery" role="group" aria-label="Fractal gallery">
+        <a class="stage" href="assets/fractal-1.png" aria-label="Enlarge fractal">
+          <img src="assets/fractal-1.png" alt="Symmetric multicoloured fractal">
+        </a>
+        <video playsinline controls preload="none" hidden aria-label="Fractal animation"></video>
+        <div class="controls">
+          <a href="assets/fractal-1.png" data-video="assets/fractal-1.mp4" aria-current="true"><img src="assets/fractal-1.png" alt="Symmetric multicoloured fractal"></a>
+          <a href="assets/fractal-2.png" data-video="assets/fractal-2.mp4"><img src="assets/fractal-2.png" alt="Rainbow waves radiating from a central swirl"></a>
+          <a href="assets/fractal-3.png" data-video="assets/fractal-3.mp4"><img src="assets/fractal-3.png" alt="Violet contours around two luminous spirals"></a>
+          <a href="assets/fractal-4.png" data-video="assets/fractal-4.mp4"><img src="assets/fractal-4.png" alt="Dark fractal surrounded by indigo contours"></a>
+        </div>
+        <div class="actions" hidden>
+          <button type="button" class="clip" data-play="Play video" data-pause="Pause video">Play video</button>
+          <button type="button" class="still" hidden>Back to image</button>
+          <button type="button" class="motion" data-stop="Pause slideshow" data-play="Start slideshow">Pause slideshow</button>
+          <span role="status" data-error="Video unavailable"></span>
+        </div>
       </div>
     </section>
-    <div class="projects">
-      <nav class="project-menu" aria-label="Progetti open source">
-        <a class="project-card research" href="https://github.com/eruggie/EMCRAG/blob/main/README.md">
-          <div class="card-top">
-            <span class="category">01 / Ricerca e intelligenza artificiale</span>
-            <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 12 24 24l12-12M12 36l12-12 12 12M24 24V7"/><circle cx="12" cy="12" r="4"/><circle cx="36" cy="12" r="4"/><circle cx="24" cy="24" r="5"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg></span>
-          </div>
-          <h2>EMCRAG Project</h2>
-          <p class="project-subtitle">Edge Medical Corrective RAG</p>
-          <p class="project-description">Ricerca sperimentale sulle risposte a domande mediche in italiano: modelli locali, recupero delle evidenze e valutazione dei risultati.</p>
-          <div class="card-action">
-            <span>Leggi il progetto su GitHub<small>README e documentazione della ricerca</small></span>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </div>
-        </a>
-        <a class="project-card arcade" href="https://ruge.eu.pythonanywhere.com/80_arcade_games/qbert/">
-          <div class="card-top">
-            <span class="category">02 / Passioni e sperimentazione</span>
-            <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M11 29h26l5 10H6l5-10ZM18 29V16M18 29l-4 10"/><circle cx="18" cy="11" r="6"/><circle cx="30" cy="34" r="2"/><circle cx="36" cy="34" r="2"/></svg></span>
-          </div>
-          <h2>80 Arcade Games</h2>
-          <p class="project-subtitle">La sala giochi sul Web</p>
-          <p class="project-description">Un salto negli anni ’80, direttamente dal browser. La prima tappa è Q*BERT Pyramid WEB: una piramide, quattro direzioni e un altro record da raggiungere.</p>
-          <div class="card-action">
-            <span>Entra nella sala giochi<small>Q*BERT Pyramid WEB · Desktop e tastiera</small></span>
-            <span class="arrow" aria-hidden="true">→</span>
-          </div>
-        </a>
-      </nav>
-    </div>
+    <section class="bio" aria-labelledby="about">
+      <figure>
+        <div class="photo"><img src="assets/biliardo.jpg" alt="Eugenio Ruggieri lining up a shot at the billiard table"></div>
+        <figcaption>At the billiard table · Five-pin and nine-pin billiards</figcaption>
+      </figure>
+      <div>
+        <h2 id="about">About me</h2>
+        <p>Now retired from my role as an IT executive in Tuscany’s Regional Health Service, I continue to work as a consultant, trainer, and independent researcher.</p>
+        <p>My professional background spans information systems, technological innovation, and digital transformation, with a particular focus on public healthcare.</p>
+        <p>My current research focuses primarily on artificial intelligence, its applications, and the broader technological, scientific, and societal implications of its evolution.</p>
+        <p>I like figuring out how things work, preferably by getting my hands dirty.</p>
+        <p>This is where I share my research findings, experiments, open source projects, and contributions inspired by my personal and cultural interests.</p>
+        <p>I love cinema and literature, and I still enjoy playing classic arcade games. My favourite sport is billiards, especially the five-pin and nine-pin variants.</p>
+      </div>
+    </section>
+    <nav class="projects" aria-label="Projects">
+      <a class="card research" href="https://github.com/eruggie/EMCRAG/blob/main/README.md">
+        <div><h2>EMCRAG Project</h2><p>Edge Medical Corrective RAG</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <a class="card arcade" href="https://ruge.eu.pythonanywhere.com/80_arcade_games/qbert/">
+        <div><h2>80 Arcade Games</h2><p>An arcade in your browser</p></div>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
   </main>
-  <footer class="personal-footer">
-    <span>© 2026 Eugenio Ruggieri</span>
-    <span>Ricerca · Tecnologia · Cultura</span>
-  </footer>
-</div>
+  <footer><span>© 2026 Eugenio Ruggieri</span><span>Research · Technology · Culture</span></footer>
+  <dialog aria-label="Enlarged fractal">
+    <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+    <img alt="">
+  </dialog>
 </body>
 </html>
