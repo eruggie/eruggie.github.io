@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Matematica, ricerca e arte digitale · Lambda Cubic Fibonacci Fractal">
+  <title>Fractals · Eugenio Ruggieri</title>
+  <link rel="canonical" href="https://eruggie.github.io/it/fractals/">
+  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/fractals/">
+  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/fractals/">
+  <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/fractals/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202b37'/%3E%3Ctext x='5' y='39' font-family='sans-serif' font-size='21' font-weight='700' fill='%23f5f4ef'%3Eruge.%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../personal.css">
+  <script defer src="../../fractals/zoom.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../" aria-label="Home">ruge<b>.</b></a>
+    <span class="tagline">Ricerca · Tecnologia · Cultura</span>
+    <a href="https://github.com/eruggie">GitHub ↗</a>
+    <nav aria-label="Lingua">
+      <a href="../../fractals/" lang="en" hreflang="en" aria-label="English">EN</a>
+      <a href="./" lang="it" hreflang="it" aria-label="Italiano" aria-current="page">IT</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="trail" aria-label="Percorso"><a href="../">Home</a> / <span aria-current="page">Fractals</span></nav>
+    <section class="feature">
+      <div>
+        <h1>Fractals<b>.</b></h1>
+        <p class="lead">Matematica, ricerca e arte digitale</p>
+        <p>Dei frattali mi affascina la straordinaria complessità delle strutture che si possono generare a partire da poche e semplici regole matematiche.</p>
+        <p>Qui raccolgo le mie ricerche matematiche, gli esperimenti numerici e le composizioni digitali, insieme ai metodi che utilizzo per realizzarli.</p>
+      </div>
+      <div class="fractal-figures">
+        <figure class="fractal-pair">
+          <div class="fractal-plates">
+            <button type="button" class="figure-zoom" aria-label="Ingrandisci il frattale di Mandelbrot" aria-haspopup="dialog" disabled>
+              <img src="../../assets/mandelbrot-quadratic.webp" width="1000" height="940" alt="Cardioide scura di Mandelbrot con bulbi satelliti e contorni turchesi e ramati.">
+            </button>
+            <a href="../../assets/fractal-1.png" aria-label="Apri l’immagine LCFF originale completa"><img class="lcff-detail" src="../../assets/fractal-1.png" width="2040" height="996" alt="Dettaglio centrale del LCFF con due motivi multicolori a lobi che si fronteggiano."></a>
+          </div>
+          <figcaption class="fractal-labels">
+            <div><strong>Mandelbrot</strong><i>z² + c</i></div>
+            <div><strong>LCFF</strong><i>z³ + z² + z + c</i></div>
+          </figcaption>
+        </figure>
+        <figure class="cassini">
+          <button type="button" class="figure-zoom" aria-label="Ingrandisci il grafico degli ovali di Cassini" aria-haspopup="dialog" disabled>
+            <img src="../../assets/cassini-ovals.png" width="495" height="323" alt="Ovali di Cassini per diversi valori di b², indicati sulle curve.">
+          </button>
+          <figcaption>
+            <strong>Ovale di Cassini</strong>
+            <math>
+              <mi>d</mi><mo>(</mo><mi>P</mi><mo>,</mo><msub><mi>F</mi><mn>1</mn></msub><mo>)</mo>
+              <mo>·</mo>
+              <mi>d</mi><mo>(</mo><mi>P</mi><mo>,</mo><msub><mi>F</mi><mn>2</mn></msub><mo>)</mo>
+              <mo>=</mo><msup><mi>b</mi><mn>2</mn></msup>
+            </math>
+            <span>Fuochi (−1, 0) e (1, 0)</span>
+            <math class="cartesian">
+              <msup>
+                <mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>)</mo></mrow>
+                <mn>2</mn>
+              </msup>
+              <mo>−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup>
+              <mo>=</mo><msup><mi>b</mi><mn>4</mn></msup>
+            </math>
+            <small><a href="https://commons.wikimedia.org/wiki/File:CassiniOvals01.png">Doctormatt</a> · Dominio pubblico</small>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="reading">
+      <div><p class="topics">Studio matematico · 01</p><h2>Lambda Cubic Fibonacci Fractal</h2></div>
+      <div>
+        <p>Perché due forme quasi identiche appaiono sui lati opposti di questa immagine frattale? Partendo dai primi tre numeri di Fibonacci positivi distinti, si indaga quali siano le proprietà del polinomio cubico e la geometria frattale del suo piano. E ancora quali relazioni ci sono con l’ovale di Cassini, una figura geometrica scoperta nel XVII secolo, quando le leggi di Keplero avevano introdotto le orbite ellittiche (in cui è costante la somma delle distanze da due fuochi). Cassini ipotizzò  invece che il Sole orbitasse attorno alla Terra lungo una curva in cui fosse invece costante il prodotto delle distanze da due punti fissi (i fuochi). Sebbene la sua ipotesi astronomica si rivelò errata per descrivere i moti planetari, la curva da lui formulata si dimostrò estremamente interessante sul piano geometrico e analitico, entrando stabilmente nella storia della matematica.</p>
+        <div class="links">
+          <a class="primary" href="lcff/">Esplora LCFF →</a>
+          <a href="../../assets/papers/LCFF-EN.pdf" hreflang="en">Leggi il paper · PDF / EN</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>© 2026 Eugenio Ruggieri</span><span>Ricerca · Tecnologia · Cultura</span></footer>
+  <dialog id="figure-viewer" aria-label="Immagine ingrandita">
+    <form method="dialog"><button aria-label="Chiudi" autofocus>×</button></form>
+    <img alt="">
+  </dialog>
+</body>
+</html>

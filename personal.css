@@ -57,7 +57,7 @@ figcaption, footer { font-size: .84rem; color: #b6c9e8; }
 figcaption { margin-top: 8px; }
 h2 { font-size: 2.2rem; }
 .bio p { margin: 12px 0; color: #e3e9ff; text-wrap: pretty; }
-.projects { grid-template-columns: 1fr 1fr; gap: 22px; }
+.projects { grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
 .card {
   display: flex;
   align-items: center;
@@ -69,8 +69,8 @@ h2 { font-size: 2.2rem; }
   border-radius: 16px;
   background: linear-gradient(120deg, #0b2841, #0d1537 60%, #163567);
 }
-.card h2 { font-size: clamp(21px, 2.5vw, 32px); }
-.card p { font-size: clamp(14px, 1.55vw, 20px); margin: 6px 0 0; }
+.card h2 { font-size: clamp(20px, 2vw, 29px); }
+.card p { font-size: clamp(14px, 1.24vw, 18px); margin: 6px 0 0; }
 .card span { position: absolute; right: 14px; top: 6px; font-size: 24px; }
 .card::after { content: ""; position: absolute; right: 0; bottom: 0; width: 44%; height: 80%; background: url(assets/network.svg) bottom right / contain no-repeat; }
 .arcade::after { background-image: url(assets/joystick.svg); width: 28%; bottom: 6%; right: 8%; }
@@ -99,4 +99,129 @@ footer { justify-content: space-between; border-top: 1px solid var(--line); marg
   .logo { font-size: 2rem; }
   .card::after { width: 35%; }
   .arcade::after { width: 24%; }
+}
+
+/* Fractals */
+.card div { position: relative; z-index: 1; width: 68%; }
+.fractals {
+  border-color: #b7a3ff;
+  background: linear-gradient(110deg, #201e58, #352876);
+}
+.fractals::after {
+  inset: 0 0 0 auto;
+  width: 46%;
+  height: 100%;
+  background: url(assets/fractal-1.png) 36% center / cover;
+  mask-image: linear-gradient(90deg, transparent, black 80%);
+}
+.fractals span { z-index: 1; text-shadow: 0 1px 5px #000; }
+@media (min-width: 851px) {
+  .research::after { width: 34%; }
+  .arcade::after { right: 3%; }
+}
+.trail { display: flex; flex-wrap: wrap; gap: .75rem; margin: 24px 0; color: #b6c9e8; font-size: .9rem; }
+.trail span { color: #bcafff; }
+.feature { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 4%; padding: 22px 0 44px; }
+.feature h1 { font-size: clamp(3.6rem, 7vw, 6rem); margin: 12px 0 20px; }
+.study h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); text-wrap: balance; }
+.feature .topics { letter-spacing: .12em; }
+.feature img, .feature video { display: block; width: 100%; aspect-ratio: 2040/996; border-radius: 16px; background: #070b21; }
+.feature img { height: auto; cursor: zoom-in; }
+.feature figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+.feature figcaption a, .reading a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.reading { display: grid; grid-template-columns: 2fr 3fr; gap: 4%; padding: 32px 0; border-top: 1px solid var(--line); }
+.reading h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); text-wrap: balance; }
+.reading p, .feature p:not(.topics,.lead) { color: #e1e9ff; text-wrap: pretty; }
+.reading p:first-child { margin-top: 0; }
+.reading p:last-child { margin-bottom: 0; }
+.reading math { font-size: 1.35rem; margin: 1.1rem 0; color: var(--accent); }
+.links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px; margin-top: 22px; }
+.links a { font-size: .94rem; font-weight: 650; color: var(--accent); }
+.links .primary { color: #090d29; background: var(--accent); padding: 11px 18px; border-radius: 10px; text-decoration: none; }
+.links a:hover, .reading a:hover, .feature figcaption a:hover { color: white; }
+.links .primary:hover { background: white; color: #090d29; }
+@media (max-width: 850px) {
+  .feature, .reading { grid-template-columns: 100%; gap: 20px; padding: 18px 0 28px; }
+  .trail { margin-bottom: 0; }
+  .reading { padding-top: 26px; }
+  .feature h1 { overflow-wrap: anywhere; }
+  .reading math { font-size: 1.1rem; }
+}
+
+.fractal-pair {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #57638c;
+  border-radius: 16px;
+  background: #10152e;
+}
+.fractal-plates, .fractal-labels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fractal-plates { align-items: stretch; }
+.fractal-plates a { display: block; min-width: 0; overflow: hidden; }
+.fractal-plates a:focus-visible { outline-offset: -4px; }
+.fractal-plates img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1000 / 940;
+  object-fit: cover;
+  border-radius: 0;
+}
+.fractal-plates .lcff-detail {
+  object-position: center;
+  border-left: 1px solid #57638c;
+}
+.feature .fractal-labels {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border-top: 1px solid #57638c;
+  color: #eff2ff;
+}
+.fractal-labels div { min-width: 0; padding: 12px clamp(8px, 1.4vw, 22px); }
+.fractal-labels div + div { border-left: 1px solid #57638c; }
+.fractal-labels strong { display: block; font-size: clamp(.85rem, 1.55vw, 1.2rem); }
+.fractal-labels i { color: #b7c8ec; font: italic 1rem Georgia, serif; }
+.fractal-figures {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.figure-zoom {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.figure-zoom:focus-visible { outline-offset: -4px; }
+.figure-zoom:disabled, .figure-zoom:disabled img { cursor: default; }
+.cassini {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #57638c;
+  border-radius: 16px;
+  background: #10152e;
+}
+.cassini .figure-zoom { background: white; }
+.cassini img { aspect-ratio: auto; border-radius: 0; background: white; }
+.cassini figcaption {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 14px clamp(12px, 1.4vw, 22px);
+}
+.cassini strong { font-size: 1.1rem; color: #eff2ff; }
+.cassini math { font-size: 1.12rem; color: var(--accent); }
+.cassini .cartesian { font-size: 1rem; }
+.cassini small { font-size: .73rem; }
+@media (max-width: 1030px) and (min-width: 851px), (max-width: 570px) {
+  .cassini { grid-template-columns: 1fr; }
+  .cassini .figure-zoom { max-width: 495px; justify-self: center; }
 }

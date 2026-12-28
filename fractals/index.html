@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mathematics, research and digital art · Lambda Cubic Fibonacci Fractal">
+  <title>Fractals · Eugenio Ruggieri</title>
+  <link rel="canonical" href="https://eruggie.github.io/fractals/">
+  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/fractals/">
+  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/fractals/">
+  <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/fractals/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202b37'/%3E%3Ctext x='5' y='39' font-family='sans-serif' font-size='21' font-weight='700' fill='%23f5f4ef'%3Eruge.%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../personal.css">
+  <script defer src="zoom.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../" aria-label="Home">ruge<b>.</b></a>
+    <span class="tagline">Research · Technology · Culture</span>
+    <a href="https://github.com/eruggie">GitHub ↗</a>
+    <nav aria-label="Language">
+      <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+      <a href="../it/fractals/" lang="it" hreflang="it" aria-label="Italiano">IT</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="trail" aria-label="Breadcrumb"><a href="../">Home</a> / <span aria-current="page">Fractals</span></nav>
+    <section class="feature">
+      <div>
+        <h1>Fractals<b>.</b></h1>
+        <p class="lead">Mathematics, research and digital art</p>
+        <p>What fascinates me about fractals is how a few simple mathematical rules can generate such intricate structures.</p>
+        <p>Here I share my mathematical investigations, numerical experiments and digital compositions, along with the methods I use to create them.</p>
+      </div>
+      <div class="fractal-figures">
+        <figure class="fractal-pair">
+          <div class="fractal-plates">
+            <button type="button" class="figure-zoom" aria-label="Enlarge the Mandelbrot set" aria-haspopup="dialog" disabled>
+              <img src="../assets/mandelbrot-quadratic.webp" width="1000" height="940" alt="Dark Mandelbrot cardioid and satellite bulbs surrounded by teal and copper contours.">
+            </button>
+            <a href="../assets/fractal-1.png" aria-label="Open the complete original LCFF image"><img class="lcff-detail" src="../assets/fractal-1.png" width="2040" height="996" alt="Central detail of the LCFF, with its two multicoloured lobed motifs facing each other."></a>
+          </div>
+          <figcaption class="fractal-labels">
+            <div><strong>Mandelbrot</strong><i>z² + c</i></div>
+            <div><strong>LCFF</strong><i>z³ + z² + z + c</i></div>
+          </figcaption>
+        </figure>
+        <figure class="cassini">
+          <button type="button" class="figure-zoom" aria-label="Enlarge the Cassini ovals" aria-haspopup="dialog" disabled>
+            <img src="../assets/cassini-ovals.png" width="495" height="323" alt="Cassini ovals with each curve labelled by its value of b².">
+          </button>
+          <figcaption>
+            <strong>Cassini oval</strong>
+            <math>
+              <mi>d</mi><mo>(</mo><mi>P</mi><mo>,</mo><msub><mi>F</mi><mn>1</mn></msub><mo>)</mo>
+              <mo>·</mo>
+              <mi>d</mi><mo>(</mo><mi>P</mi><mo>,</mo><msub><mi>F</mi><mn>2</mn></msub><mo>)</mo>
+              <mo>=</mo><msup><mi>b</mi><mn>2</mn></msup>
+            </math>
+            <span>Foci (−1, 0) and (1, 0)</span>
+            <math class="cartesian">
+              <msup>
+                <mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>)</mo></mrow>
+                <mn>2</mn>
+              </msup>
+              <mo>−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup>
+              <mo>=</mo><msup><mi>b</mi><mn>4</mn></msup>
+            </math>
+            <small><a href="https://commons.wikimedia.org/wiki/File:CassiniOvals01.png">Doctormatt</a> · Public domain</small>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="reading">
+      <div><p class="topics">Mathematical investigation · 01</p><h2>Lambda Cubic Fibonacci Fractal</h2></div>
+      <div>
+        <p>Why do two nearly identical shapes appear on opposite sides of this fractal image? Starting with the first three distinct positive Fibonacci numbers, we investigate the properties of the resulting cubic polynomial and the fractal geometry of its parameter plane. How does this geometry relate to the Cassini oval? This curve was discovered in the seventeenth century, when Kepler’s laws had already introduced elliptical orbits. On an ellipse, the sum of the distances from any point on the curve to the two foci is constant. Cassini proposed that the Sun orbited the Earth along a curve on which the product of the distances to two fixed points (the foci) was constant. Although his astronomical hypothesis proved incorrect as a description of planetary motion, the curve he formulated proved to be of considerable geometric and analytic interest and earned a lasting place in the history of mathematics.</p>
+        <div class="links">
+          <a class="primary" href="lcff/">Explore LCFF →</a>
+          <a href="../assets/papers/LCFF-EN.pdf" hreflang="en">Read paper · PDF / EN</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>© 2026 Eugenio Ruggieri</span><span>Research · Technology · Culture</span></footer>
+  <dialog id="figure-viewer" aria-label="Enlarged image">
+    <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+    <img alt="">
+  </dialog>
+</body>
+</html>

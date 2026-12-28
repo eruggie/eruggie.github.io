@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simmetrie e dimensione di box-counting del Lambda Cubic Fibonacci Fractal. Leggi il lavoro di Eugenio Ruggieri.">
+  <title>Lambda Cubic Fibonacci Fractal (LCFF) · Eugenio Ruggieri</title>
+  <link rel="canonical" href="https://eruggie.github.io/it/fractals/lcff/">
+  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/fractals/lcff/">
+  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/fractals/lcff/">
+  <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/fractals/lcff/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202b37'/%3E%3Ctext x='5' y='39' font-family='sans-serif' font-size='21' font-weight='700' fill='%23f5f4ef'%3Eruge.%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../../personal.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="../../" aria-label="Home">ruge<b>.</b></a>
+    <span class="tagline">Ricerca · Tecnologia · Cultura</span>
+    <a href="https://github.com/eruggie">GitHub ↗</a>
+    <nav aria-label="Lingua">
+      <a href="../../../fractals/lcff/" lang="en" hreflang="en" aria-label="English">EN</a>
+      <a href="./" lang="it" hreflang="it" aria-label="Italiano" aria-current="page">IT</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="trail" aria-label="Percorso"><a href="../../">Home</a> / <a href="../">Fractals</a> / <span aria-current="page">LCFF</span></nav>
+    <section class="feature study">
+      <div>
+        <p class="topics">Dinamica complessa · LCFF</p>
+        <h1>Lambda Cubic Fibonacci Fractal<b>.</b></h1>
+        <p class="lead">Geometria del piano dei parametri e dimensione di box-counting</p>
+        <p>Eugenio Ruggieri · 2026</p>
+        <div class="links">
+          <a class="primary" href="../../../assets/papers/LCFF-EN.pdf" hreflang="en">Leggi il paper · PDF / EN</a>
+          <a href="../../../assets/papers/LCFF-EN.pdf" download hreflang="en">Scarica ↓</a>
+        </div>
+      </div>
+      <figure>
+        <video controls playsinline preload="none" poster="../../../assets/fractal-1.png" src="../../../assets/fractal-1.mp4" aria-label="Ingrandimento animato del frattale LCFF, senza audio"></video>
+        <figcaption>Animazione senza audio · 10 s <a href="../../../assets/fractal-1.png">Immagine originale · 2040 × 996</a></figcaption>
+      </figure>
+    </section>
+    <section class="reading">
+      <h2>Sintesi</h2>
+      <div>
+        <p>Il LCFF raccoglie i parametri per cui l’orbita di zero resta limitata sotto iterazione cubica. Spieghiamo la simmetria dei due motivi laterali e dimostriamo, mediante un disco invariante, che la dimensione di box-counting dell’insieme è 2. Per la frontiera presentiamo conteggi a scale finite.</p>
+      </div>
+    </section>
+    <section class="reading">
+      <h2>Perché due motivi?</h2>
+      <div>
+        <p>Gli esponenti 1, 2 e 3 provengono dalla successione di Fibonacci. Ogni punto λ determina un parametro c che resta fisso durante l’iterazione.</p>
+        <math display="block">
+          <mi>c</mi><mo>=</mo><mi>T</mi><mo>(</mo><mi>λ</mi><mo>)</mo><mo>=</mo>
+          <mfrac><mrow><mi>λ</mi><mo>(</mo><mn>2</mn><mo>−</mo><mi>λ</mi><mo>)</mo></mrow><mn>4</mn></mfrac>
+        </math>
+        <math display="block">
+          <msub><mi>z</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="0.5em"/>
+          <msub><mi>z</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo>
+          <msub><mi>z</mi><mi>n</mi></msub><mo>+</mo><msubsup><mi>z</mi><mi>n</mi><mn>2</mn></msubsup><mo>+</mo>
+          <msubsup><mi>z</mi><mi>n</mi><mn>3</mn></msubsup><mo>+</mo><mi>c</mi>
+        </math>
+        <p>I punti λ e 2 − λ danno lo stesso valore di c e quindi la stessa orbita. Una rotazione di 180° attorno a 1 scambia i due motivi. La curva esterna liscia è un ovale di Cassini, tracciato dalla prima soglia di arresto di XaoS. Si trova interamente all’esterno del LCFF.</p>
+      </div>
+    </section>
+    <section class="reading">
+      <h2>L’insieme e la frontiera</h2>
+      <div><p>L’insieme ha interno non vuoto e quindi dimensione di box-counting pari a 2. Per il bordo digitale le pendenze misurate a scale finite variano da 1,104 a 1,207. Queste misure non determinano la dimensione di box-counting della frontiera matematica.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Paper e citazione</h2>
+      <div>
+        <p>Eugenio Ruggieri (2026). <cite lang="en">Lambda Cubic Fibonacci Fractal (LCFF). Parameter Plane Geometry and Box-Counting Dimension.</cite> <a href="../../../assets/papers/LCFF-EN.pdf" hreflang="en">PDF · EN · 2 pagine</a></p>
+        <p>Uso la denominazione LCFF per identificare la costruzione matematica e l’immagine oggetto di questo studio. Non rivendico alcuna priorità o scoperta indipendente.</p>
+      </div>
+    </section>
+  </main>
+  <footer><span>© 2026 Eugenio Ruggieri</span><span>Ricerca · Tecnologia · Cultura</span></footer>
+</body>
+</html>
