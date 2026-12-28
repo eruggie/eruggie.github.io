@@ -9,13 +9,13 @@
   <link rel="alternate" hreflang="en" href="https://eruggie.github.io/">
   <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/">
   <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202b37'/%3E%3Ctext x='5' y='39' font-family='sans-serif' font-size='21' font-weight='700' fill='%23f5f4ef'%3Eruge.%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202b37'/%3E%3Ctext x='5' y='39' font-family='sans-serif' font-size='21' font-weight='700' fill='%23f5f4ef'%3Eruge%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="personal.css">
   <script defer src="gallery.js"></script>
 </head>
 <body>
   <header>
-    <strong class="logo">ruge<b>.</b></strong>
+    <strong class="logo">ruge</strong>
     <span class="tagline">Research · Technology · Culture</span>
     <a href="https://github.com/eruggie">GitHub ↗</a>
     <nav aria-label="Language">
@@ -24,37 +24,40 @@
     </nav>
   </header>
   <main>
-    <section class="intro" aria-labelledby="name">
-      <div>
+    <div class="profile">
+      <div class="intro">
         <p class="topics">Artificial Intelligence · Digital Transformation · ICT</p>
-        <h1 id="name">Eugenio<br>Ruggieri<b>.</b></h1>
-        <p class="lead">Technology and research,<br><b>driven by curiosity.</b></p>
+        <h1 id="name">Eugenio Ruggieri</h1>
+        <p class="lead">Technology and research, <br><b>driven by curiosity.</b></p>
       </div>
-      <div class="gallery" role="group" aria-label="Fractal gallery">
-        <a class="stage" href="assets/fractal-1.png" aria-label="Enlarge fractal">
-          <img src="assets/fractal-1.png" alt="Symmetric multicoloured fractal">
-        </a>
-        <video playsinline controls preload="none" hidden aria-label="Fractal animation"></video>
-        <div class="controls">
-          <a href="assets/fractal-1.png" data-video="assets/fractal-1.mp4" aria-current="true"><img src="assets/fractal-1.png" alt="Symmetric multicoloured fractal"></a>
-          <a href="assets/fractal-2.png" data-video="assets/fractal-2.mp4"><img src="assets/fractal-2.png" alt="Rainbow waves radiating from a central swirl"></a>
-          <a href="assets/fractal-3.png" data-video="assets/fractal-3.mp4"><img src="assets/fractal-3.png" alt="Violet contours around two luminous spirals"></a>
-          <a href="assets/fractal-4.png" data-video="assets/fractal-4.mp4"><img src="assets/fractal-4.png" alt="Dark fractal surrounded by indigo contours"></a>
-        </div>
-        <div class="actions" hidden>
-          <button type="button" class="clip" data-play="Play video" data-pause="Pause video">Play video</button>
-          <button type="button" class="still" hidden>Back to image</button>
-          <button type="button" class="motion" data-stop="Pause slideshow" data-play="Start slideshow">Pause slideshow</button>
-          <span role="status" data-error="Video unavailable"></span>
-        </div>
-      </div>
-    </section>
-    <section class="bio" aria-labelledby="about">
-      <figure>
-        <div class="photo"><img src="assets/biliardo.jpg" alt="Eugenio Ruggieri lining up a shot at the billiard table"></div>
-        <figcaption>At the billiard table · Five-pin and nine-pin billiards</figcaption>
+      <figure class="photo">
+        <img width="1546" height="1536" src="assets/biliardo.jpg" alt="Eugenio Ruggieri lining up a shot at the billiard table">
+        <figcaption>At the billiard table - Five-pin billiards</figcaption>
       </figure>
-      <div>
+      <nav class="projects" aria-labelledby="explore">
+        <h2 id="explore">Explore</h2>
+        <ul role="list">
+          <li>
+            <a class="card research" href="https://github.com/eruggie/EMCRAG/blob/main/README.md">
+              <div><strong>EMCRAG Project</strong><span>Edge Medical Corrective RAG</span></div>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="card arcade" href="https://ruge.eu.pythonanywhere.com/80_arcade_games/qbert/">
+              <div><strong>80 Arcade Games</strong><span>An arcade in your browser</span></div>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="card fractals" href="fractals/">
+              <div><strong>Fractals</strong><span>Mathematics, research and digital art</span></div>
+              <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <section class="bio" aria-labelledby="about">
         <h2 id="about">About me</h2>
         <p>Now retired from my role as an IT executive in Tuscany’s Regional Health Service, I continue to work as a consultant, trainer, and independent researcher.</p>
         <p>My professional background spans information systems, technological innovation, and digital transformation, with a particular focus on public healthcare.</p>
@@ -62,22 +65,27 @@
         <p>I like figuring out how things work, preferably by getting my hands dirty.</p>
         <p>This is where I share my research findings, experiments, open source projects, and contributions inspired by my personal and cultural interests.</p>
         <p>I love cinema and literature, and I still enjoy playing classic arcade games. My favourite sport is billiards, especially the five-pin and nine-pin variants.</p>
+      </section>
+    </div>
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Fractal gallery</h2>
+      <a class="stage" href="assets/fractal-1.png" aria-label="Enlarge fractal">
+        <img src="assets/fractal-1.png" alt="Symmetric multicoloured fractal">
+      </a>
+      <video playsinline controls preload="none" hidden aria-label="Fractal animation"></video>
+      <div class="controls">
+        <a href="assets/fractal-1.png" data-video="assets/fractal-1.mp4" aria-current="true"><img src="assets/fractal-1.png" alt="Symmetric multicoloured fractal"></a>
+        <a href="assets/fractal-2.png" data-video="assets/fractal-2.mp4"><img src="assets/fractal-2.png" alt="Rainbow waves radiating from a central swirl"></a>
+        <a href="assets/fractal-3.png" data-video="assets/fractal-3.mp4"><img src="assets/fractal-3.png" alt="Violet contours around two luminous spirals"></a>
+        <a href="assets/fractal-4.png" data-video="assets/fractal-4.mp4"><img src="assets/fractal-4.png" alt="Dark fractal surrounded by indigo contours"></a>
+      </div>
+      <div class="actions" hidden>
+        <button type="button" class="clip" data-play="Play video" data-pause="Pause video">Play video</button>
+        <button type="button" class="still" hidden>Back to image</button>
+        <button type="button" class="motion" data-stop="Pause slideshow" data-play="Start slideshow">Pause slideshow</button>
+        <span role="status" data-error="Video unavailable"></span>
       </div>
     </section>
-    <nav class="projects" aria-label="Projects">
-      <a class="card research" href="https://github.com/eruggie/EMCRAG/blob/main/README.md">
-        <div><h2>EMCRAG Project</h2><p>Edge Medical Corrective RAG</p></div>
-        <span aria-hidden="true">↗</span>
-      </a>
-      <a class="card arcade" href="https://ruge.eu.pythonanywhere.com/80_arcade_games/qbert/">
-        <div><h2>80 Arcade Games</h2><p>An arcade in your browser</p></div>
-        <span aria-hidden="true">↗</span>
-      </a>
-      <a class="card fractals" href="fractals/">
-        <div><h2>Fractals</h2><p>Mathematics, research and digital art</p></div>
-        <span aria-hidden="true">→</span>
-      </a>
-    </nav>
   </main>
   <footer><span>© 2026 Eugenio Ruggieri</span><span>Research · Technology · Culture</span></footer>
   <dialog aria-label="Enlarged fractal">
