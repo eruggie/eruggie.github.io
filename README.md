@@ -23,3 +23,7 @@ open source e alcuni dei miei interessi per la matematica e l’arte digitale.
 Original site code / Codice originale del sito · [GPL-3.0-only](LICENSE).
 See the linked projects for their respective licenses and the
 [game credits](https://eruggie.github.io/80_arcade_games/qbert/licenses.html) for third-party notices.
+
+## Author
+
+[Eugenio Ruggieri (eruggie)](https://github.com/eruggie)
