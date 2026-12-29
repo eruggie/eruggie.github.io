@@ -4,3 +4,21 @@ __pycache__/
 .env.*
 *.sqlite3
 *.db
+
+# Local documents and server files
+/AGENTS.md
+/deployment/
+/backend/
+/maintenance/
+/publication_reports/
+/PUBLICATION*.md
+/SOURCE_PROVENANCE.json
+*.py
+*.sqlite
+*.sqlite3-*
+*.sqlite-*
+*.db-*
+*.token
+*.pem
+*.key
+*.bak
