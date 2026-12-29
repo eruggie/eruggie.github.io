@@ -250,3 +250,8 @@ footer { justify-content: space-between; border-top: 1px solid var(--line); marg
 }
 
 .visit-counter { font-variant-numeric: tabular-nums; white-space: nowrap; color: #b6c9e8; }
+
+/* Research and game introduction pages */
+.project-illustration { margin: 0; min-width: 0; }
+.project-illustration img { aspect-ratio: auto; object-fit: contain; }
+.project-illustration figcaption { margin-top: 10px; color: #b6c9e8; }

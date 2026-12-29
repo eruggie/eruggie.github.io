@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research on multimodal retrieval-augmented generation for Italian medical question answering on local edge hardware. Explore EMCRAG, MedGemma and RAGAS evaluation.">
+  <title>EMCRAG – Edge Medical Corrective RAG | Eugenio Ruggieri</title>
+  <link rel="canonical" href="https://eruggie.github.io/emcrag/">
+  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/emcrag/">
+  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/emcrag/">
+  <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/emcrag/">
+  <link rel="stylesheet" href="../personal.css">
+  <meta name="author" content="Eugenio Ruggieri">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EMCRAG – Edge Medical Corrective RAG | Eugenio Ruggieri">
+  <meta property="og:description" content="Research on multimodal retrieval-augmented generation for Italian medical question answering on local edge hardware. Explore EMCRAG, MedGemma and RAGAS evaluation.">
+  <meta property="og:url" content="https://eruggie.github.io/emcrag/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://eruggie.github.io/assets/emcrag-architecture.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://eruggie.github.io/emcrag/#page",
+  "url": "https://eruggie.github.io/emcrag/",
+  "name": "EMCRAG – Edge Medical Corrective RAG | Eugenio Ruggieri",
+  "description": "Research on multimodal retrieval-augmented generation for Italian medical question answering on local edge hardware. Explore EMCRAG, MedGemma and RAGAS evaluation.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "https://eruggie.github.io/#author",
+    "name": "Eugenio Ruggieri",
+    "alternateName": "eruggie",
+    "url": "https://eruggie.github.io/",
+    "sameAs": [
+      "https://github.com/eruggie",
+      "https://orcid.org/0009-0000-3014-3545"
+    ]
+  },
+  "image": "https://eruggie.github.io/assets/emcrag-architecture.png",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "EMCRAG",
+    "author": {
+      "@type": "Person",
+      "@id": "https://eruggie.github.io/#author",
+      "name": "Eugenio Ruggieri",
+      "alternateName": "eruggie",
+      "url": "https://eruggie.github.io/",
+      "sameAs": [
+        "https://github.com/eruggie",
+        "https://orcid.org/0009-0000-3014-3545"
+      ]
+    },
+    "description": "Research on multimodal retrieval-augmented generation for Italian medical question answering on local edge hardware. Explore EMCRAG, MedGemma and RAGAS evaluation.",
+    "url": "https://eruggie.github.io/emcrag/",
+    "image": "https://eruggie.github.io/assets/emcrag-architecture.png",
+    "codeRepository": "https://github.com/eruggie/EMCRAG"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://eruggie.github.io/#website",
+    "url": "https://eruggie.github.io/",
+    "name": "Eugenio Ruggieri"
+  }
+}
+  </script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../" aria-label="Home">ruge<b>.</b></a>
+    <span class="tagline">Research · Technology · Culture</span>
+    <a href="https://github.com/eruggie">GitHub ↗</a>
+    <nav aria-label="Language">
+      <a href="../emcrag/" lang="en" hreflang="en" aria-current="page">EN</a>
+      <a href="../it/emcrag/" lang="it" hreflang="it">IT</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="trail" aria-label="Breadcrumb"><a href="../">Home</a> / <span aria-current="page">EMCRAG</span></nav>
+    <section class="feature study project-feature">
+      <div>
+        <p class="topics">Artificial intelligence · Healthcare research</p>
+        <h1>EMCRAG<b>.</b></h1>
+        <p class="lead">Edge Medical Corrective Retrieval-Augmented Generation</p>
+        <p>An independent research project by Eugenio Ruggieri investigating Italian medical question answering with a compact multimodal language model running on local hardware.</p>
+        <div class="links"><a class="primary" href="https://github.com/eruggie/EMCRAG">Explore the research on GitHub ↗</a><a href="https://github.com/eruggie/EMCRAG/tree/v1.0.0">Version v1.0.0 ↗</a></div>
+      </div>
+      <figure class="project-illustration">
+        <a href="../assets/emcrag-architecture.png"><img src="../assets/emcrag-architecture.png" alt="EMCRAG pipeline showing vision-guided query expansion, retrieval, corrective routing and generation"></a>
+        <figcaption>EMCRAG pipeline architecture · Research repository, v1.0.0</figcaption>
+      </figure>
+    </section>
+    <section class="reading">
+      <h2>Abstract</h2>
+      <div><p>EMCRAG investigates how corrective retrieval-augmented generation can support a local, inspectable medical question-answering workflow. The architecture combines vision-guided query augmentation, retrieval from a local corpus, corrective routing, conditional web recovery and token-aware generation.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Methodology</h2>
+      <div><p>The baseline RAGAS evaluation covers 196 cases: 100 textual questions from the Italian medical benchmark and 96 image-and-text cases from Italian MMMED. Four systems are compared: M0 and M1 (base and FT-10K adapted standalone MedGemma), and R0 and R1 (the base pipeline and the pipeline with adapted final generation). Metrics include context precision, context recall, faithfulness, response relevancy and noise sensitivity.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Results and limitations</h2>
+      <div><p>Retrieval was more focused for corpus-aligned textual questions and weaker for image-centred questions. Answers could be relevant while remaining insufficiently grounded. Fine-tuning did not produce substantial overall improvements: standalone relevance deteriorated, while the adapted pipeline showed stronger textual grounding. Differences in external evidence limit attribution of that gain to the adapter alone. These findings are research results and require clinical validation before any clinical use.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Research materials</h2>
+      <div><p>The public repository includes notebooks, numerical RAGAS scores, paired statistical analyses, tables and figures. Full datasets, model weights and the definitive adapter have separate access requirements.</p><div class="links"><a class="primary" href="https://github.com/eruggie/EMCRAG/blob/main/REPRODUCIBILITY.md">Reproducibility ↗</a><a href="https://github.com/eruggie/EMCRAG/blob/main/EXPERIMENT_AUDIT.md">Experimental audit ↗</a><a href="https://github.com/eruggie/EMCRAG/tree/main/experimental_freeze_v07_06/paper_tables_figures">Tables and figures ↗</a><a href="https://github.com/eruggie/EMCRAG/blob/main/CITATION.cff">Citation ↗</a><a href="https://orcid.org/0009-0000-3014-3545">ORCID ↗</a></div></div>
+    </section>
+  </main>
+  <footer><span>© 2026 Eugenio Ruggieri</span><span>Research · Technology · Culture</span></footer>
+</body>
+</html>

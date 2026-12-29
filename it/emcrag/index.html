@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ricerca sulla generazione multimodale aumentata dal recupero di informazioni per quesiti medici in italiano su hardware locale. EMCRAG, MedGemma e valutazione RAGAS.">
+  <title>EMCRAG – Edge Medical Corrective RAG | Eugenio Ruggieri</title>
+  <link rel="canonical" href="https://eruggie.github.io/it/emcrag/">
+  <link rel="alternate" hreflang="en" href="https://eruggie.github.io/emcrag/">
+  <link rel="alternate" hreflang="it" href="https://eruggie.github.io/it/emcrag/">
+  <link rel="alternate" hreflang="x-default" href="https://eruggie.github.io/emcrag/">
+  <link rel="stylesheet" href="../../personal.css">
+  <meta name="author" content="Eugenio Ruggieri">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EMCRAG – Edge Medical Corrective RAG | Eugenio Ruggieri">
+  <meta property="og:description" content="Ricerca sulla generazione multimodale aumentata dal recupero di informazioni per quesiti medici in italiano su hardware locale. EMCRAG, MedGemma e valutazione RAGAS.">
+  <meta property="og:url" content="https://eruggie.github.io/it/emcrag/">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:image" content="https://eruggie.github.io/assets/emcrag-architecture.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://eruggie.github.io/it/emcrag/#page",
+  "url": "https://eruggie.github.io/it/emcrag/",
+  "name": "EMCRAG – Edge Medical Corrective RAG | Eugenio Ruggieri",
+  "description": "Ricerca sulla generazione multimodale aumentata dal recupero di informazioni per quesiti medici in italiano su hardware locale. EMCRAG, MedGemma e valutazione RAGAS.",
+  "inLanguage": "it",
+  "author": {
+    "@type": "Person",
+    "@id": "https://eruggie.github.io/#author",
+    "name": "Eugenio Ruggieri",
+    "alternateName": "eruggie",
+    "url": "https://eruggie.github.io/",
+    "sameAs": [
+      "https://github.com/eruggie",
+      "https://orcid.org/0009-0000-3014-3545"
+    ]
+  },
+  "image": "https://eruggie.github.io/assets/emcrag-architecture.png",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "EMCRAG",
+    "author": {
+      "@type": "Person",
+      "@id": "https://eruggie.github.io/#author",
+      "name": "Eugenio Ruggieri",
+      "alternateName": "eruggie",
+      "url": "https://eruggie.github.io/",
+      "sameAs": [
+        "https://github.com/eruggie",
+        "https://orcid.org/0009-0000-3014-3545"
+      ]
+    },
+    "description": "Ricerca sulla generazione multimodale aumentata dal recupero di informazioni per quesiti medici in italiano su hardware locale. EMCRAG, MedGemma e valutazione RAGAS.",
+    "url": "https://eruggie.github.io/it/emcrag/",
+    "image": "https://eruggie.github.io/assets/emcrag-architecture.png",
+    "codeRepository": "https://github.com/eruggie/EMCRAG"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://eruggie.github.io/#website",
+    "url": "https://eruggie.github.io/",
+    "name": "Eugenio Ruggieri"
+  }
+}
+  </script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../../it/" aria-label="Home">ruge<b>.</b></a>
+    <span class="tagline">Ricerca · Tecnologia · Cultura</span>
+    <a href="https://github.com/eruggie">GitHub ↗</a>
+    <nav aria-label="Lingua">
+      <a href="../../emcrag/" lang="en" hreflang="en">EN</a>
+      <a href="../../it/emcrag/" lang="it" hreflang="it" aria-current="page">IT</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="trail" aria-label="Percorso"><a href="../../it/">Home</a> / <span aria-current="page">EMCRAG</span></nav>
+    <section class="feature study project-feature">
+      <div>
+        <p class="topics">Intelligenza artificiale · Ricerca sanitaria</p>
+        <h1>EMCRAG<b>.</b></h1>
+        <p class="lead">Edge Medical Corrective Retrieval-Augmented Generation</p>
+        <p>Un progetto di ricerca indipendente di Eugenio Ruggieri dedicato allo studio della risposta a quesiti medici in italiano mediante un modello linguistico multimodale compatto eseguito su hardware locale.</p>
+        <div class="links"><a class="primary" href="https://github.com/eruggie/EMCRAG">Esplora la ricerca su GitHub ↗</a><a href="https://github.com/eruggie/EMCRAG/tree/v1.0.0">Versione v1.0.0 ↗</a></div>
+      </div>
+      <figure class="project-illustration">
+        <a href="../../assets/emcrag-architecture.png"><img src="../../assets/emcrag-architecture.png" alt="Architettura di EMCRAG con espansione visuale della domanda, recupero, instradamento correttivo e generazione"></a>
+        <figcaption>Architettura di EMCRAG · Repository della ricerca, v1.0.0</figcaption>
+      </figure>
+    </section>
+    <section class="reading">
+      <h2>Abstract</h2>
+      <div><p>EMCRAG studia come la generazione aumentata dal recupero di informazioni, con meccanismi correttivi, possa supportare un processo locale e ispezionabile di risposta a quesiti medici. L’architettura integra l’arricchimento della domanda guidato dalle immagini, la ricerca in un corpus locale, l’instradamento correttivo, il recupero condizionale dal web e una generazione che tiene conto del numero di token.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Metodologia</h2>
+      <div><p>La valutazione di base con RAGAS comprende 196 casi: 100 quesiti testuali del benchmark medico italiano e 96 quesiti con immagini e testo di Italian MMMED. Sono confrontati quattro sistemi: M0 e M1 (MedGemma autonomo di base e adattato con FT-10K) e R0 e R1 (pipeline di base e pipeline con generatore finale adattato). Le metriche comprendono context precision, context recall, faithfulness, response relevancy e noise sensitivity.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Risultati e limiti</h2>
+      <div><p>Il recupero delle informazioni è risultato più mirato per i quesiti testuali coerenti con il corpus e più debole per quelli centrati sulle immagini. Le risposte potevano essere pertinenti pur rimanendo insufficientemente supportate dalle fonti. Il fine-tuning non ha prodotto miglioramenti sostanziali complessivi: la pertinenza del modello autonomo è diminuita, mentre la pipeline adattata ha mostrato un maggiore ancoraggio testuale alle fonti. Le differenze nelle informazioni esterne recuperate limitano l’attribuzione del miglioramento al solo adattatore. I risultati sono sperimentali e richiedono validazione clinica prima di un eventuale uso clinico.</p></div>
+    </section>
+    <section class="reading">
+      <h2>Materiali della ricerca</h2>
+      <div><p>Il repository pubblico comprende notebook, punteggi numerici RAGAS, analisi statistiche appaiate, tabelle e figure. Dataset completi, pesi dei modelli e adattatore definitivo richiedono accessi separati.</p><div class="links"><a class="primary" href="https://github.com/eruggie/EMCRAG/blob/main/REPRODUCIBILITY.md">Riproducibilità ↗</a><a href="https://github.com/eruggie/EMCRAG/blob/main/EXPERIMENT_AUDIT.md">Verifica sperimentale ↗</a><a href="https://github.com/eruggie/EMCRAG/tree/main/experimental_freeze_v07_06/paper_tables_figures">Tabelle e figure ↗</a><a href="https://github.com/eruggie/EMCRAG/blob/main/CITATION.cff">Citazione ↗</a><a href="https://orcid.org/0009-0000-3014-3545">ORCID ↗</a></div></div>
+    </section>
+  </main>
+  <footer><span>© 2026 Eugenio Ruggieri</span><span>Ricerca · Tecnologia · Cultura</span></footer>
+</body>
+</html>
