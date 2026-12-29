@@ -248,3 +248,5 @@ footer { justify-content: space-between; border-top: 1px solid var(--line); marg
   .cassini { grid-template-columns: 1fr; }
   .cassini .figure-zoom { max-width: 495px; justify-self: center; }
 }
+
+.visit-counter { font-variant-numeric: tabular-nums; white-space: nowrap; color: #b6c9e8; }
